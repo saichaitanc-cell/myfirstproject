@@ -4,7 +4,7 @@ print(f"Min: {low}, Max: {high}, Avg: {avg:.2f}")'''
 def stats(values):
     if len(values)==0:
         return None,None,None
-    
+     
     low=high=total=values[0]
     for value in values[1:]:
         if value < low:

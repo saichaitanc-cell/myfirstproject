@@ -16,7 +16,7 @@ while True:                                                     #OUTER LOOP
             break                                               #INNER LOOP
 
     again = input("........")#"Play again? (y/n): "
-    #if again !="y":
-      #  print("Thanks for playing!")
-        #break                                                  #OUTER LOOP
+    if again !="y":
+        print("Thanks for playing!")
+        break                                                  #OUTER LOOP
         
